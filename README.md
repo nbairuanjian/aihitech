@@ -1,8 +1,6 @@
 # 🚀 AI开源黑科技
 
-**<span style="color:green;">解压密码：aitools</span>**
-<br>
-**<span style="color:red;">温馨提示：如遇打不开或者加载慢，请先关闭VPN后再试。</span>**
+**<span style="color:green;">解压密码：ai_gongju</span>**
 <br>
 最新版本安装包，请根据您的设备选择下载安装。
 <br>
@@ -11,28 +9,28 @@
 
 适用于安卓手机和平板设备。
 
-⬇️ **[下载 Android APK](https://www.mediafire.com/folder/m6sduywj5fufz/android)**
+⬇️ **[下载 Android APK](https://1846813555.share.123pan.cn/123pan/FNdjTd-IKJcA?pwd=vKdt)**
 
 
 ## 🍎 iOS
 
 适用于 iPhone / iPad。
 
-⬇️ **[下载 iOS 版本](https://www.mediafire.com/folder/y2hge71d6lopk/ios)**
+⬇️ **[下载 iOS 版本](https://1846813555.share.123pan.cn/123pan/FNdjTd-jPeZA?pwd=z2GW)**
 
 
 ## 💻 macOS
 
 适用于 Mac 电脑。
 
-⬇️ **[下载 macOS 版本](https://www.mediafire.com/folder/i3y64la16gtme/mac)**
+⬇️ **[下载 macOS 版本](https://1846813555.share.123pan.cn/123pan/FNdjTd-VtNZA?pwd=bAl7)**
 
 
 ## 🪟 Windows
 
 适用于 Windows 10 / Windows 11。
 
-⬇️ **[下载 Windows 版本](https://www.mediafire.com/folder/qrfgwkx0xzjne/windows)**
+⬇️ **[下载 Windows 版本](https://1846813555.share.123pan.cn/123pan/FNdjTd-1zmcA?pwd=1Naw)**
 
 
 ---
